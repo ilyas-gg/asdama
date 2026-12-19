@@ -1,0 +1,7 @@
+﻿*.db
+*.onnx
+reviews/
+__pycache__/
+.venv/
+*.zip
+*.mp4
